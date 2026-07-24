@@ -1,0 +1,125 @@
+					=========================================
+								1.  list  
+					=========================================
+Index
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+=>What is List
+=>Purpose of List
+=>Notations of List
+=>Operations on List
+		a) Indexing
+		b) Slicing
+=>Types of List
+		a) Empty List
+		b) Non-Empty List
+=>Creating List with Other Objects
+=>Memory Management of List
+=>Pre-Defined Functions list----MOST IMP
+=>Inner List OR Nested List
+=>Pre-Defined Functions  with Inner list
+=>Programming Examples
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+Properties of List
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+=>Here 'list' is one of the Pre-Defined Class and Treated as List data type.
+=>The Purpose of List Data Type is that "To store Multiple Values either of Same Type or Different Type 
+   with Unique OR Duplicates in single Object".
+=>To Store the Data in List, the Elements OR Values Must be stored within Square Brackets [ ] and the values must be separated by comma.
+=>Syntax:   varname=[Val1,Val2,......,Val-n]  , Here varname is an object of <class, 'list'>
+=>An Object of List maintains Insertion Order.
+=>On the Object of list, we can Perform Both Indexing and Slicing Operations.
+=>An Object of List  belongs to MUTABLE bcoz List allows us Update Its Values either By using Indexing OR By using 
+    Slicing Operations.
+=>In Python Programming, we can Create Two Types of List Objects. They are
+				
+				1. Empty List
+				2. Non-Empty List
+---------------------------------
+Empty List
+---------------------------------
+=>An Empty List is One, which does not contain any Elements and whose length is 0
+=>Syntax:    listobj=[]
+			OR
+		    listobj=list()
+---------------------------------
+Non-Empty List
+---------------------------------
+=>A Non-Empty List is One, which contains  Elements and whose length is >0
+=>Syntax1:  listobj=[Val1,Val2,......,Val-n]
+=>Syntax2:  listobj=list(Object)---------->Here object Represent Iterable Object (Sequence Type,List,Set,Dict)
+=>Syntax3:  listobj=list([Object])--------->Here bject Represent Non-Iterable Object (Fundamental data Type)
+--------------------------------------------
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+Examples
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+>>> lst=[10,20,30,40,50,20]
+>>> print(lst,type(lst))----------------[10, 20, 30, 40, 50, 20] <class 'list'>
+>>> lst1=[100,"Robin","Python",45.67,True,2+3j]
+>>> print(lst1,type(lst1))-----------------[100, 'Robin', 'Python', 45.67, True, (2+3j)] <class 'list'>
+--------------------------------------
+>>> lst1=[100,"Robin","Python",45.67,True,2+3j]
+>>> print(lst1,type(lst1))-------------[100, 'Robin', 'Python', 45.67, True, (2+3j)] <class 'list'>
+>>> lst1[0]-------------------------------100
+>>> lst1[-1]------------------------------(2+3j)
+>>> len(lst1)-----------------------------6
+>>> lst1[0:3]-----------------------------[100, 'Robin', 'Python']
+>>> lst1[::-1]------------------------------[(2+3j), True, 45.67, 'Python', 'Robin', 100]
+-----------------------------------------------------
+>>> lst1=[100,"RS","Python",45.67,True,2+3j]
+>>> print(lst1,type(lst1),id(lst1))---------------[100, 'RS', 'Python', 45.67, True, (2+3j)] <class 'list'> 1657510100032
+>>> lst1[1]---------------------------'RS'
+>>> lst1[1]="Rossum" # Index Based Updation
+>>> print(lst1,type(lst1),id(lst1))-----------[100, 'Rossum', 'Python', 45.67, True, (2+3j)] <class 'list'> 1657510100032
+>>> lst1[2:5]=["DSC",55.55,False] # Slice Based Updation
+>>> print(lst1,type(lst1),id(lst1))-------[100, 'Rossum', 'DSC', 55.55, False, (2+3j)] <class 'list'> 1657510100032
+>>> lst1[::2]=[500,"Django",111]  #  # Slice Based Updation
+>>> print(lst1,type(lst1),id(lst1))--------[500, 'Rossum', 'Django', 55.55, 111, (2+3j)] <class 'list'> 1657510100032
+>>> lst1[-1]=345  # Index Based Updation
+>>> print(lst1,type(lst1),id(lst1))--------[500, 'Rossum', 'Django', 55.55, 111, 345] <class 'list'> 1657510100032
+>>> for v in lst1:
+...		print(v)
+...
+		500
+		Rossum
+		Django
+		55.55
+		111
+		345
+---------------------------------------------
+>>> lst1=[]
+>>> print(lst1,type(lst1),len(lst1))------------[] <class 'list'> 0
+		OR
+>>> lst2=list()
+>>> print(lst2,type(lst2),len(lst2))------------[] <class 'list'> 0
+>>> lst1=[10,20,30]
+>>> print(lst1,type(lst1),len(lst1))--------------[10, 20, 30] <class 'list'> 3
+------------------------------------------------------
+>>> lst1=[200,245,253,0,123,211]
+>>> print(lst1)----------------------------[200, 245, 253, 0, 123, 211]
+>>> b=bytes(lst1)
+>>> print(b,type(b))----------------------b'\xc8\xf5\xfd\x00{\xd3' <class 'bytes'>
+>>> lst2=list(b)
+>>> print(lst2,type(lst2))---------------[200, 245, 253, 0, 123, 211] <class 'list'>
+-----------------------------
+>>> s="MISSISSIPPI"
+>>> print(s,type(s))----------------MISSISSIPPI <class 'str'>
+>>> lst=list(s)
+>>> print(lst,type(lst))------------['M', 'I', 'S', 'S', 'I', 'S', 'S', 'I', 'P', 'P', 'I'] <class 'list'>
+>>> lst=list("RADAR")
+>>> print(lst,type(lst))-------------['R', 'A', 'D', 'A', 'R'] <class 'list'>
+>>> s="MISSISSIPPI"
+>>> print(s,type(s))-----------------MISSISSIPPI <class 'str'>
+>>> lst=list([s])
+>>> print(lst,type(lst))-------------['MISSISSIPPI'] <class 'list'>
+------------------------------------
+>>> a=10
+>>> print(a,type(a))------------------10 <class 'int'>
+>>> lst=list(a)-------------------------TypeError: 'int' object is not iterable
+>>> lst=list([a])
+>>> print(lst,type(lst))--------------[10] <class 'list'>
+>>> lst=list(12.34)-------------------TypeError: 'float' object is not iterable
+>>> lst=list([12.34])
+>>> print(lst,type(lst))--------------[12.34] <class 'list'>
+>>> lst=list(range(10,21,2))
+>>> print(lst,type(lst))-----------------[10, 12, 14, 16, 18, 20] <class 'list'>
+------------------------------------

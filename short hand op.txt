@@ -1,0 +1,21 @@
+				===========================================
+						Python--Short Hand Operators
+							To Improve the efficiency
+				===========================================
+
+				General Expression:		varname3 = varname1 op varname2
+							=>here Varname3 is called Ouput variable
+							=>here varname1 and  varname2 are called Input Variables
+							Overall , Input and Output variable Different. 
+							So that We can't apply Short Hand Operators
+				---------------------------------OR------------------------------------------------------
+				General Expression:		varname1 = varname1 op varname2
+					=>here Varname1 is called Ouput variable
+					=>here varname1 and  varname2 are called Input Variables
+			=>Special Point:  Varname1 is acting as Both Input and Output Variable
+				So that We can apply Short Hand Operators
+
+			Short hand Operation:  varname1 op=  varname2
+							Here op= is called Short hand Operator
+
+				

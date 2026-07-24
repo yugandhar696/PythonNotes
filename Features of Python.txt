@@ -1,0 +1,19 @@
+			===========================================================
+							Features of Python
+			===========================================================
+=>Features of any language is nothing but SERVICES or FACILITIES provided Language Developers and these features are available in languages and they are used by Language Programmers for Developing Real Time Applications.
+=>In Python Programming Lang, we have 11 Features. They are
+
+					1. Simple
+					2.  Platform Independent
+					3. Dynamically Typed 
+					4. Interpreted 
+					5. Freeware and Open Source 
+					6. High Level
+					7. Robust (Strong)
+					8. Extensible 
+					9. Embedded 
+					10. Supports Third Party Modules
+					11. Both Functional and Object Oriented
+=============================================================================================
+

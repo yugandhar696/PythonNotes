@@ -1,0 +1,88 @@
+				=======================================================
+							1. set 
+				=======================================================
+Index
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+=>What is Set
+=>Purpose of Set
+=>Notations of Set
+=>Operations on Set
+		a) Indexing
+		b) Slicing
+=>Types of Sets
+		a) Empty Set
+		b) Non-Empty Set
+=>Creating Set with Other Objects
+=>Memory Management of Set
+=>Pre-Defined Functions Set----MOST IMP
+=>Inner Set OR Nested Set
+=>Combination sets with List and tuple
+=>Problem Solving Approaches by using Set Functions and Bitwise Operators with Ven Diagrams.
+=>Programming Examples
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+Properties of set
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+=>Here 'set' is one of the Pre-Defined Class and Treated as Set data type.
+=>The purpose of 'set' data type is that "To store Multiple Values either of Same Type or Different Type 
+   Both Types with Unique Values Only in single Object(Duplicates are not allowed)".
+=>To Store the Data in set, the Elements OR Values Must be stored within Curly Braces { } and the values must be 
+    separated by comma.
+=>Syntax:   setobj={Val1,Val2,.....,Val-n}
+=>An Object of set Never Maintains Insertion Order bcoz PVM will display any Possibility of set Elements.
+=>An Object of set , we can't Perform Indexing and Slicing Operations.
+=>An Object of set belongs to Both IMMUTABLE and MUTABLE.
+=>=>In Python Programming, we can Create Two Types of Set Objects. They are
+				
+				1. Empty Set
+				2. Non-Empty Set
+---------------------------------
+Empty Set
+---------------------------------
+=>An Empty Set is One, which does not contain any Elements and whose length is 0
+=>Syntax:    setobj=set()
+---------------------------------
+Non-Empty set
+---------------------------------
+=>A Non-Empty Set is One, which contains  Elements and whose length is >0
+=>Syntax1:  setobj={Val1,Val2,......,Val-n}
+=>Syntax2:  setobj=set(IterableObject)
+=>Syntax2:  setobj=set([NonIterableObject])
+=>Syntax2:  setobj=set((NonIterableObject,))
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+Examples
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+>>> s1={10,20,30,40,50,60,10,20,15}
+>>> print(s1,type(s1))--------------{50, 20, 40, 10, 60, 30, 15} <class 'set'>
+>>> print(s1,type(s1))--------------{50, 20, 40, 10, 60, 30, 15} <class 'set'>
+>>> s1[0]------------------------------TypeError: 'set' object is not subscriptable
+>>> s1[0:4]----------------------------TypeError: 'set' object is not subscriptable
+-------------------------------------------------
+>>> s1={100,"RS",34.56,True}
+>>> print(s1,type(s1),id(s1))----------------------{True, 'RS', 100, 34.56} <class 'set'> 1336021178784
+>>> s1[0]="PYTHON"--------------------------------TypeError: 'set' object does not support item assignment
+>>> s1.add("PYTHON")
+>>> print(s1,type(s1),id(s1))-----------------------{True, 'RS', 'PYTHON', 100, 34.56} <class 'set'> 1336021178784
+-------------------------------------------------
+>>>s2=set()
+>>> print(s2,type(s2),len(s2))-----------set() <class 'set'> 0
+>>> s1={10,20,3.4}
+>>> print(s1,type(s1),len(s1))----------{10, 3.4, 20} <class 'set'> 3
+-------------------------------------------------------
+>>> lst=[10,20,30,10,20,30,10,20,30]
+>>> print(lst,type(lst))------------------------[10, 20, 30, 10, 20, 30, 10, 20, 30] <class 'list'>
+>>> s1=set(lst)
+>>> print(s1,type(s1))------------------------{10, 20, 30} <class 'set'>
+>>> s="MISSISSIPPI"
+>>> print(s,type(s))---------------------------MISSISSIPPI <class 'str'>
+>>> s1=set(s)
+>>> print(s1,type(s1))-----------------------{'P', 'M', 'S', 'I'} <class 'set'>
+----------------------------------------------------------
+>>> a=10
+>>> print(a,type(a))-------------------------10 <class 'int'>
+>>> s1=set(a)--------------------------------TypeError: 'int' object is not iterable
+>>> s1=set([a])
+>>> print(s1,type(s1))--------------------{10} <class 'set'>
+>>> s1=set((a))-----------------------------TypeError: 'int' object is not iterable
+>>> s1=set((a,))
+>>> print(s1,type(s1))-------------------{10} <class 'set'>
+==========================================x=================================================

@@ -1,0 +1,40 @@
+				=======================================================
+								2. float
+				=======================================================
+=>Here 'float' is a Pre-Defined Class and treated as Fundamental Data Type.
+=>The Purpose of float data type is that "To store Real Constant Values OR Floating Point Values ( Values with 
+    Decimal Places)" such as CGPA, Percentage, Percentile...etc
+=>The float data type can also used for Storing Scientific Notation Data.
+=>The General Format of Scientific Notation Data is given bellow.
+						Mantisa e Exponent	
+=>The Eqv. floating Value for Scientific Notation Data =  Mantisa x 10 to the Power of Expoent
+=>The Advantage of Scientific Notation Data is that "To take Less Memory Space for Big Decimal Values".
+---------------------------------------------------------------
+Examples
+---------------------------------------------------------------
+>>> a=2.3
+>>> print(a,type(a))----------------------------2.3 <class 'float'>
+>>> a=1.2
+>>> b=2.4
+>>> c=a+b
+>>> print(a,type(a))---------------------------1.2 <class 'float'>
+>>> print(b,type(b))---------------------------2.4 <class 'float'>
+>>> print(c,type(c))---------------------------3.5999999999999996 <class 'float'>
+-----------------------------------------------------------------
+>>> a=10
+>>> b=12.3
+>>> c=a+b
+>>> print(a,type(a))----------------------------10 <class 'int'>
+>>> print(b,type(b))----------------------------12.3 <class 'float'>
+>>> print(c,type(c))-----------------------------22.3 <class 'float'>
+--------------------------------------------------------------------------
+>>> a=4e2
+>>> print(a,type(a))--------------------------------400.0 <class 'float'>
+>>> a=4e-2
+>>> print(a,type(a))--------------------------------0.04 <class 'float'>
+>>> a=10e-4
+>>> print(a,type(a))--------------------------------0.001 <class 'float'>
+>>> a=0.00000000000000000000000000000000000000000005
+>>> print(a,type(a))-------------------------------5e-44 <class 'float'>
+-----------------------------------------------------------------------------------------------------
+NOTE: Python Programming Contains Only float data type but not double data type.

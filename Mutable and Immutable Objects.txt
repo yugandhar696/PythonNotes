@@ -1,0 +1,21 @@
+			=======================================================
+					Mutable and Immutable Objects
+			=======================================================
+-------------------------------
+Mutable Object
+-------------------------------
+=>A Mutable Object is one, which will satisfy the following Property
+		1. The Value of Mutable Object can be modified at Same Address.
+
+Examples:  bytearray,list,set,dict.
+--------------------------------
+Immutable Object
+--------------------------------
+=>An Immutable Object is one, which will satisfy the following Properties
+
+		1. The Value of Immutable Object Can't be changed at Same Address.
+			(Value Changed and Modified Valued Placed at New Address)
+		2.Immutable Objects  does not support item assignment
+
+Examples: int, float, bool, complex,str,bytes,range,tuple,set,frozenset,NoneType.
+=======================================================================================

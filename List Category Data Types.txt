@@ -1,0 +1,10 @@
+			==============================================================
+							 List Category Data Types 
+			==============================================================
+=>The Purpose of List Category Data Types  is that "To store Multiple Values either of Same Type or Different Type 
+   with Unique OR Duplicates in single Object".
+=>In Python Programming, we have 2 Data Types in List Category . They are
+
+						1.  list   (Mutable)
+						2. tuple (Immutable)
+----------------------------------------------------------------------------------------------------------------------------------------------------------

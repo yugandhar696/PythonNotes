@@ -1,0 +1,36 @@
+				===========================================================
+					Applications Developed by Using Full Stack Python
+				===========================================================
+=>By using Full Stack Python , we can Develop the Following Applications.
+
+			1.  Development of Web Applications ( Web Sites )
+					
+				i) By using JAVA Lang ==> Tech: JDBC, Servelts, JSP, Spring, Spring Boot, ...etc
+					  ( Sun MS INC USA--->Oracle Corp)
+				ii) By using C#.net Lang===>Tech: ASP.Net, ASP.Net Micro Services..............etc
+					(MicroSoft )
+				iii) By using PYTHON Lang==>Tech: Django, Flask, Bottle, Pyramid...etc
+					(Python Software Foundation--PSF)
+					"Less lines of Code and Gives More Meaning"--Due to more Modules
+
+			2. Development of Gaming Applications
+			3. Development Artificial Intelligence Applications
+							i. Machine Learning
+							ii. Deep Learning
+			4. Development of Image Processing
+			5. Development of Audio and Video Based Applications
+			6. Develoment of Web Scarpping OR Web Harvesting
+			7. Development of Bussiness Applications----(B Apps)-----amazon, uber, imobile......
+			8. Development of Scientific Applications.
+			9.  Development of OS Installers
+			10. Development of Languages----Spark, Scala
+			11. Development of Desktop GUI Applications.
+			12. Development of Data  Analysis and Data Analytics
+			13. Developmen of Complex Math Calculations.
+			14. Development of IOT Applications.
+			15. Development of Automation Testing.
+			16. Development of Animitation 
+			18. Development of CAD and CAM Application
+			19. Development of Computer Vision
+			20. Education Sectors.
+			.................

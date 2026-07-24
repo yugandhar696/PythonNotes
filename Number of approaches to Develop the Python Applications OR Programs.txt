@@ -1,0 +1,117 @@
+			=================================================================
+			      Number of approaches to Develop the Python Applications OR Programs
+			=================================================================
+----------------------------------
+Definition of Program
+----------------------------------
+=>Set of Optimized Instructions is called Program.
+=>Optimized Instructions are nothing But Takes Less Time Complexity and Takes Less Space Complexity.
+---------------------------------------------------------
+What is the Use of Writing Program
+---------------------------------------------------------
+=>The purpose of writing the Program is that "To Perform Some Task by Writing  Set of Oprimized Instructions".
+=>When we write any Python Program, we Must Save on Some File Name with an extension .py (FileName.py).
+=>FileName.py (Python Program available in Secondary Memory(Hard Disk).
+--------------------------------------------------------
+=>In Python Industry, we have TWO Approaches to develop Python Programs. They are
+				
+				1. By using Interactive Approach
+				2. By using Batch Mode Approach
+------------------------------------------------------------------------------------------------------------------------------------------------------------
+1. By using Interactive Approach
+------------------------------------------------------------------------------------------------------------------------------------------------------------
+=>In Interactive Approach, The python programmer can  write One statement at a time and Gets One output at a Time.
+=>Interactive Approach is Useful for Testing One Instruction at a time Not Useful for Develping OR Writing the Programs and More Over There is No Facility to Save the Program and we can't Re-Use such Code in other part of the Program.
+--------------------------------------------------------------------------
+Examples Softwares:	 
+			Python Command Prompt (From Python Software Foundation-comes along with Python Software)
+--------------------------------------------------------------------------
+Examples
+------------------------------
+>>> a=100
+>>> b=200
+>>> c=a+b
+>>> print(a)------------100
+>>> print(b)------------200
+>>> print(c)------------300
+=>To Save the Program and to Re-Use  Code in other part of the Program / project, we must go for Batch Mode Approach.
+------------------------------------------------------------------------------------------------------------------------------------------------------------
+2. By using Batch Mode Approach.
+------------------------------------------------------------------------------------------------------------------------------------------------------------
+=>In Batch Mode Approach, Python Programmer Develops Set of Optimized Instructions and the Programmer Must save on Some File Name with an extension .py (FileName.py).
+=>To write the Program, we must use Batch Mode.
+=>Hence in Batch Mode Development, we save the Program and we Re-Use that Code in Other Part of the Program OR Application.
+-------------------------
+Examples Softwares:  Python IDLE Shell (From Python Software Foundation-comes along with Python Software-IDE)
+					--we don't Use bcoz we don't have  Language related In-built Error Mechanism Highlights
+-------------------------------
+Real time IDES
+-------------------------------
+=>An IDE is one of the Third Party Software, where we can Develop the Program  and IDEs Provides In-Built Comfortabilities for develping Taks in real Time.
+
+Examples:
+					i) Pycharm
+					ii) Anaconda Jupiter Note Book
+					iii) Anaconda Spider
+					iv) VS Studio
+					v) Google Colab
+					vi) Sublime Text......etc
+------------------------------------------------------------------------------------------------------------------------------------------------------------
+Steps  run the Python Program from Windows Command Prompt
+------------------------------------------------------------------------------------------------------------------------------------------------------------
+=>Go to Windows Command Prompt
+=>Goto Your Folder where Python Program saved (E:\\KVR-PYTHON-4PM\Batch Mode)
+			E:\\KVR-PYTHON-4PM\Batch Mode>
+=>To run Python Program from Windows Command Prompt, we use Two Tools. They are
+
+				1. python
+				2. py
+
+=>The above tools present in C:\Users\KVR\AppData\Local\Programs\Python\Python313 Folder
+Syntax-1:    E:\\KVR-PYTHON-4PM\Batch Mode>python FileName.py
+
+Syntax-2:    E:\\KVR-PYTHON-4PM\Batch Mode>py FileName.py
+-----------------------------------------------
+Examples
+------------------------------------------------
+E:\KVR-PYTHON-4PM\BATCH MODE>python SumEx1.py
+100
+200
+300
+
+E:\KVR-PYTHON-4PM\BATCH MODE>python SumEx2.py
+-----------------------
+Val of a= 100
+Val of b= 200
+Sum= 300
+-----------------------
+
+E:\KVR-PYTHON-4PM\BATCH MODE>python SumEx3.py
+Enter First Value:20
+Enter Second Value:3.4
+--------------------------------------------------
+Val of a=20.0
+Val of b=3.4
+sum(20.0,3.4)=23.4
+------------------------------
+E:\KVR-PYTHON-4PM\BATCH MODE>py SumEx1.py
+100
+200
+300
+
+E:\KVR-PYTHON-4PM\BATCH MODE>py SumEx2.py
+-----------------------
+Val of a= 100
+Val of b= 200
+Sum= 300
+-----------------------
+
+E:\KVR-PYTHON-4PM\BATCH MODE>py SumEx3.py
+Enter First Value:2.3
+Enter Second Value:7.7
+--------------------------------------------------
+Val of a=2.3
+Val of b=7.7
+sum(2.3,7.7)=10.0
+------------------------------
+------------------------------------------------------------------------------------------------------------------------------------------------------------

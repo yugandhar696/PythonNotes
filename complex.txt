@@ -1,0 +1,65 @@
+			=======================================================
+								4. complex
+			=======================================================
+=>Here 'complex' is a Pre-Defined Class and treated as Fundamental Data Type.
+=>The purpose of complex data type is that "To Store Complex Values".
+=>The General Notation of Complex Numbers is given Bellow.
+			
+					a+bj   OR  a-bj
+
+			=>Here 'a' is called Real Part
+			=>here 'b' is called Imaginary Part
+			=>here Letter 'j' Represents sqrt(-1)  OR sqr(j) = -1
+
+=>Internally, real and Imaginary parts Treated as Float type Only
+=>To get real and Imaginary Parts from Complex Object, we Use Two Pre-Defined Attributes. They are
+							i) real
+							ii) imag
+			Syntax:   ComplexObj.real---->Give Real part of Complex Number
+					ComplexObj.imag-->Give Imginary part of Complex Number
+-------------------------------------------------------------------------------------------------------------------------------------------------
+Examples
+-------------------------------------------------------------------------------------------------------------------------------------------------
+>>> a=2+3j
+>>> print(a,type(a))------------------------(2+3j) <class 'complex'>
+>>> b=2-3j
+>>> print(b,type(b))------------------------(2-3j) <class 'complex'>
+>>> c=-3-4j
+>>> print(c,type(c))------------------------(-3-4j) <class 'complex'>
+>>> d=-6+5j
+>>> print(d,type(d))-----------------------(-6+5j) <class 'complex'>
+----------------------------------------
+>>> a=2.5+4.5j
+>>> print(a,type(a))-----------------------(2.5+4.5j) <class 'complex'>
+>>> b=-4.5-6.7j
+>>> print(b,type(b))------------------------(-4.5-6.7j) <class 'complex'>
+>>> c=4.6-5.6j
+>>> print(c,type(c))------------------------(4.6-5.6j) <class 'complex'>
+------------------------------------------
+>>> a=3j
+>>> print(a,type(a))--------------------------3j <class 'complex'>
+>>> b=3.5j
+>>> print(b,type(b))------------------------- 3.5j <class 'complex'>
+>>> c=-3j
+>>> print(c,type(c))-------------------------- (-0-3j) <class 'complex'>
+>>> d=-4.5j
+>>> print(d,type(d))-------------------------- (-0-4.5j) <class 'complex'>
+--------------------------------------------
+>>> a=2+3J
+>>> print(a,type(a))---------------------------(2+3j) <class 'complex'>
+----------------------------------------------------------
+>>> a=2+3j
+>>> print(a,type(a))-----------------------(2+3j) <class 'complex'>
+>>> print(a.real)----------------------------2.0
+>>> print(a.imag)--------------------------3.0
+
+>>> a=2.3+4.5j
+>>> print(a,type(a))----------------------(2.3+4.5j) <class 'complex'>
+>>> print(a.real)--------------------------2.3
+>>> print(a.imag)------------------------4.5
+>>> a=-3j
+>>> print(a,type(a))---------------------(-0-3j) <class 'complex'>
+>>> print(a.real)--------------------------     -0.0
+>>> print(a.imag)------------------------     -3.0
+>>> print(a.imaginary)-------------------------AttributeError: 'complex' object has no attribute 'imaginary'
+---------------------------------------------------------------------------------------------------------------------------------------------------

@@ -1,0 +1,38 @@
+					==================================================
+								3. bool
+					==================================================
+=>Here 'bool' is One of the Pre-Defined Class and Treated as Fundamental Data Type.
+=>The purpose of 'bool' data type is that "To Store True  ,  False Values".
+=>In Python Programming, True and False are called Keywords and treated as values of bool type.
+=>In Python Programming, Internally the Value of True is Considered as 1 and False as 0.
+=>
+----------------------------------------------------------------------------------------------------------------------------------------------------
+Examples
+----------------------------------------------------------------------------------------------------------------------------------------------------
+>>> a=True
+>>> b=False
+>>> print(a,type(a))---------------------True <class 'bool'>
+>>> print(b,type(b))---------------------False <class 'bool'>
+------------------------------
+>>> k=true---------------------------------NameError: name 'true' is not defined.
+>>> v=false--------------------------------NameError: name 'false' is not defined.
+-------------------------------
+>>> true=True
+>>> false=False
+>>> print(true,type(true))-------------True <class 'bool'>
+>>> print(false,type(false))-----------False <class 'bool'>
+----------------------------------------
+>>> a=True
+>>> b=False
+>>> c=a+b
+>>> print(c)---------------------------1
+>>> print(True+False-True)------0
+>>> print(True+False-2)----------  -1
+>>> print(2*False+1+True)---------2
+>>> print(True/True)---------------1.0
+>>> print(False/True)--------------0.0
+>>> print(False/False)---------------ZeroDivisionError: division by zero
+>>> print(True/False)-----------------ZeroDivisionError: division by zero
+>>> print(True+0b1111)---------------16
+>>> print(0xF/False)-------------------ZeroDivisionError: division by zero
+----------------------------------------------------------------------------------------------------------------------------------------------------

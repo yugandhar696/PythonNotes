@@ -1,0 +1,54 @@
+			================================================================
+						Copy Techniques in Python
+			================================================================
+=>In Python Programming, we have 2 Types of Copy Techniques. They are
+
+			1. Shallow Copy
+			2. Deep Copy
+---------------------------------------------------------------------------------------------------------------------------------------------
+1. Shallow Copy
+---------------------------------------------------------------------------------------------------------------------------------------------
+=>The Properties of Shallow Copy are
+
+		i.  The Initial Content of Two Objects are Same.
+		ii. The Memory Address of two Objects are Different. 
+		iii. The Modifications are Independent.
+		     ( Whatever the Changes we do on one Object, those changes are not Reflecting On Other Object]
+=>To implement Shallow Copy, we use copy().
+=>Syntax:   ObjectName2=ObjectName1.copy()
+------------------------------
+Examples
+------------------------------
+>>> lst1=[10,"RS"]
+>>> print(lst1,type(lst1),id(lst1))-----------------[10, 'RS'] <class 'list'> 2523649366720
+>>> lst2=lst1.copy() # Shallow Copy
+>>> print(lst2,type(lst2),id(lst2))-----------------[10, 'RS'] <class 'list'> 2523649371328
+>>> lst1.append("PYTHON")
+>>> lst2.insert(0,"HYD")
+>>> print(lst1,type(lst1),id(lst1))----------------[10, 'RS', 'PYTHON'] <class 'list'> 2523649366720
+>>> print(lst2,type(lst2),id(lst2))----------------['HYD', 10, 'RS'] <class 'list'> 2523649371328
+---------------------------------------------------------------------------------------------------------------------------------------------
+2. Deep Copy
+---------------------------------------------------------------------------------------------------------------------------------------------
+=>The Properties of Deep Copy are
+
+		i.  The Initial Content of Two Objects are Same.
+		ii. The Memory Address of two Objects are Same. 
+		iii. The Modifications are Dependent.
+		     ( Whatever the Changes we do on one Object, those changes  Reflecting On Other Object]
+=>To implement Deep Copy, we use Assigment Operator ( = ) Only
+=>Syntax:   ObjectName2=ObjectName1
+----------------------------
+Examples
+----------------------------
+>>> lst1=[10,"RS"]
+>>> print(lst1,type(lst1),id(lst1))----------------[10, 'RS'] <class 'list'> 2523681450240
+>>> lst2=lst1 # Deep Copy
+>>> print(lst2,type(lst2),id(lst2))---------------[10, 'RS'] <class 'list'> 2523681450240
+>>> lst1.append("PYTHON")
+>>> print(lst1,type(lst1),id(lst1))-----------------[10, 'RS', 'PYTHON'] <class 'list'> 2523681450240
+>>> print(lst2,type(lst2),id(lst2))-----------------[10, 'RS', 'PYTHON'] <class 'list'> 2523681450240
+>>> lst2.insert(0,"HYD")
+>>> print(lst1,type(lst1),id(lst1))----------------['HYD', 10, 'RS', 'PYTHON'] <class 'list'> 2523681450240
+>>> print(lst2,type(lst2),id(lst2))----------------['HYD', 10, 'RS', 'PYTHON'] <class 'list'> 2523681450240
+---------------------------------------------------------------------------------------------------------------------------------------------

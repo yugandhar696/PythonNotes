@@ -1,0 +1,60 @@
+				======================================================
+							Full Stack Python 
+							To get Job Industry
+				======================================================
+-------------------------------------------------------------
+Module-1: Python Programming Lang--Back Bone Full Stack Python
+-------------------------------------------------------------
+	1. Core Python Programming
+	2. Advanced Python Programming
+			Projects: 3 Projects + 2 Projects
+-------------------------------------------------------------------------------------------
+Module-2: Python For Data Science
+-------------------------------------------------------------------------------------------
+	1. Numpy Programming--Numpy Module
+	2. Pandas Programming--pandas module
+	3. Matplotlib Programming--matplotlib
+Projects: 3 Projects + 2 projects-----EDA Projects / ETL Projects
+-------------------------------------------------------------------------------------------
+Module-3: UI Technologies OR Front-End Technologies
+-------------------------------------------------------------------------------------------
+	1. HTML
+	2. CSS
+	3. Java Script
+	4. BootStrap
+	5. React / Angular
+Project: Static Web Project
+-------------------------------------------------------------------------------------------
+Module-4:  Dynamic Web FrameWorks
+-------------------------------------------------------------------------------------------
+	1. Django
+	2. Flask
+	3. Rest API
+=>Project: Dynamic Web Site + Hosting Methodologies
+-------------------------------------------------------------------------------------------
+Module-5: DataBase Softwares
+-------------------------------------------------------------------------------------------
+	1. MySQL
+	2. MongoDB
+-------------------------------------------------------------------------------------------
+Module-6: Tools
+-------------------------------------------------------------------------------------------
+	1. Git and GitHub
+	2. Testing Methodlogies
+	3. Cloud Basics--AWS and GCP
+	4. Resume Building
+-------------------------------------------------------------------------------------------
+
+
+To Get the "Full Stack  Python" Develper--U Must Complete Coding skills and U Must be Graduate
+
+Most Imp:  You Need Not Know C, C++, Java, C#.net.....Any lang (Dummy--No Problem)
+
+KVR --makes u EXPERT in CODING Provided, U Must do the following
+				1. Student Must  Attend the Classes Puntually.
+				2. Student Must Read and Practice the Programs / Use Cases
+				3. Student Respond in Class
+==========================================x============================================
+			
+
+				

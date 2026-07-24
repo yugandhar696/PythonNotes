@@ -1,0 +1,72 @@
+			===========================================================
+					3. Relational Operators (Comparision Operators)
+			===========================================================
+=>The Purpose of Relational Operators is that "To Compare Two Values".
+=>If Two Objects OR Values Connected with Relational Operator then It is called Relational Expression.
+=>The Result of Relational Expression is either True OR False.
+=>The Relational Expression is called Simple Test Condition and gives either True OR False.
+=>In Python Programming, we have 6 Types of Relational Operators. They are given in the following Table
+----------------------------------------------------------------------------------------------------------------------------------------------------------
+SLNO		SYMBOL			MEANING			EXAMPLES
+----------------------------------------------------------------------------------------------------------------------------------------------------------
+1.			>				greater than			print(10>20)---------------False
+												print(20>5)-----------------True
+
+2.			<				less than				print(10<20)----------------True
+												print(10<-30)---------------False
+
+3.			==				equality				print(10==10)---------------True
+						  (double equal to)		print(5==6)-------------------False
+
+4.			!=				not equal to			print(10!=10)----------------False
+												print(10!=20)----------------True
+
+5.			>=				greater than			print(10>=5)-----------------True
+							or equal to			print(10>=20)---------------False
+
+6.			<=				less than				print(10<=5)----------------False
+							or equal to			print(10<=10)--------------True
+----------------------------------------------------------------------------------------------------------------------------------------------------------
+NOTE: When we compare Str Values with relational operators then Internally PVM Considers UNICODE Values.
+Examples
+-----------------
+>>> "ROBIN">="robin"
+False
+>>> "wrong">="wrnog"
+True
+>>> "ThIs">="THSi"
+True
+>>> "$">=" "
+True
+>>> "#">="^ "
+False
+>>> ord("A")
+65
+>>> ord("Z")
+90
+>>> ord("a")
+97
+>>> ord("z")
+122
+>>> ord("R")
+82
+>>> ord("r")
+114
+>>> ord("o")
+111
+>>> ord("n")
+110
+>>> ord("$")
+36
+>>> ord(" ")
+32
+>>> ord("#")
+35
+>>> ord("^")
+94
+>>> chr(65)
+'A'
+>>> chr(90)
+'Z'
+>>>
+==============================================x=============================================

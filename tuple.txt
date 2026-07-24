@@ -1,0 +1,106 @@
+				===========================================================
+								2. tuple
+				===========================================================
+Index
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+=>What is tuple
+=>Purpose of tuple
+=>Notations of tuple
+=>Operations on tuple
+		a) Indexing
+		b) Slicing
+=>Types of tuples
+		a) Empty tuple
+		b) Non-Empty tuple
+=>Creating tuple with Other Objects
+=>Memory Management of tuple
+=>Pre-Defined Functions tuple----MOST IMP
+=>Inner tuple OR Nested tuple
+=>Combination tuple with list
+=>Pre-Defined Functions  with Inner tuple
+=>Programming Examples
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+Properties of tuple
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+=>Here 'tuple' is one of the Pre-Defined Class and Treated as List data type.
+=>The purpose of 'tuple' is that "To Store Multiple Values either of Same Type OR Different Types OR Both the Types 
+     with Unique OR Duplicates as CONSTANT Values in Single Object".
+=>In otherwords, The Values of Tuple are Constant .
+=>To Store the Data in tuple, the Elements OR Values Must be stored within braces ( ) and the values must be 
+     separated by comma.
+=>An Object of Tuple Maintains Insertion Order.
+=>On the Object of tuple, we can Perform Both Indexing and Slicing Operations.
+=>An Object of tuple belongs to IMMUTABLE bcoz 'tuple' object does not support item assignment.
+=>We can Create Two Types of tuple Objects. They are
+			1. Empty Tuple
+			2. Non-Empty Tuple
+----------------------------------
+1. Empty Tuple
+----------------------------------
+=>An Empty Tuple is One, which does not contain any Elements and whose length is 0.
+=>Syntax:  tupleobj=( )
+			OR
+		   tupleobj=tuple()
+----------------------------------
+2. Non-Empty Tuple
+----------------------------------
+=>A Non-Empty Tuple is One, which contains  Elements and whose length is >0.
+=>Syntax1:    tupleobj=(Val1,Val2,.....,Val-n)
+=>Syntax2:	tupleobj=Val1,Val2,.....,Val-n
+=>Syntax3:    tupleobj=Val1,
+=>Syntax4:    tupleobj=tuple(object)----->Here object Must be Iterable Object
+=>Syntax5:    tupleobj=tuple([object])----->Here object Must be Non-Iterable Object
+=>Syntax6:    tupleobj=tuple((object))----->Here object Must be Non-Iterable Object
+=>Syntax7:    tupleobj=tuple((object, ))----->Here object Must be Non-Iterable Object
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+NOTE: The functionality of tuple is exactly similar to list. But an object of list belongs to MUTABLE bcoz list object allows us to Perform Adding, deletion, updation..etc Operation Where as an object of tuple belongs to IMMUTABLE bcoz tuple object never allows to perform Object Assigment (Adding, deletion, updation..etc Operation not possible).
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+Examples
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+>>> tpl=(10,20,30,40,10,20)
+>>> print(tpl,type(tpl))------------------------(10, 20, 30, 40, 10, 20) <class 'tuple'>
+>>> tpl1=(10,"RS",45.67,True,2+3j)
+>>> print(tpl1,type(tpl1))---------------------(10, 'RS', 45.67, True, (2+3j)) <class 'tuple'>
+-------------------------------
+>>> tpl1=(10,"RS",45.67,True,2+3j)
+>>> print(tpl1,type(tpl1))-----------------------(10, 'RS', 45.67, True, (2+3j)) <class 'tuple'>
+>>> tpl1[1]----------------------------------'RS'
+>>> tpl1[-4]---------------------------------'RS'
+>>> tpl1[0:3]--------------------------------(10, 'RS', 45.67)
+>>> tpl1[::2]----------------------------------(10, 45.67, (2+3j))
+>>> tpl1[::-1]----------------------------------((2+3j), True, 45.67, 'RS', 10)
+---------------------------------------
+>>> tpl1=(10,"RS",45.67,True,2+3j)
+>>> print(tpl1,type(tpl1))--------------------------(10, 'RS', 45.67, True, (2+3j)) <class 'tuple'>
+>>> tpl1[1]="Rossum"-----------------------------TypeError: 'tuple' object does not support item assignment
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+>>> t1=()
+>>> print(t1,type(t1),len(t1))-----------------() <class 'tuple'> 0
+		OR
+>>> t2=tuple()
+>>> print(t2,type(t2),len(t2))-----------------() <class 'tuple'> 0
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+>>> tpl=(10,20,30,10,30)
+>>> print(tpl,type(tpl),len(tpl))-------------------(10, 20, 30, 10, 30) <class 'tuple'> 5
+
+>>> tpl=10,20,30,40,"Python"
+>>> print(tpl,type(tpl),len(tpl))-------------------(10, 20, 30, 40, 'Python') <class 'tuple'> 5
+
+>>> s="NISSON"
+>>> print(s,type(s))--------------------------NISSON <class 'str'>
+>>> tpl=tuple(s)
+>>> print(tpl,type(tpl),len(tpl))------------('N', 'I', 'S', 'S', 'O', 'N') <class 'tuple'> 6
+
+>>> a=(10)
+>>> print(a,type(a))-----------------------10 <class 'int'>
+>>> tpl=tuple(a)---------------------------TypeError: 'int' object is not iterable
+>>> tpl=tuple([a])
+>>> print(tpl,type(tpl),len(tpl))-------------(10,) <class 'tuple'> 1
+>>> x=20,
+>>> print(x,type(x))----------------------------(20,) <class 'tuple'>
+>>> tpl=tuple(10,)------------------------------TypeError: 'int' object is not iterable
+>>> tpl=tuple([10,])
+>>> print(tpl,type(tpl),len(tpl))----------------(10,) <class 'tuple'> 1
+>>> tpl=tuple((10,))
+>>> print(tpl,type(tpl),len(tpl))----------------(10,) <class 'tuple'> 1
+---------------------------------------------------------------------------------------------------------------------------------

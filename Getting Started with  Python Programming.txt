@@ -1,0 +1,47 @@
+			============================================================
+					Getting Started with  Python Programming
+			============================================================
+----------------------------------------------------------------
+Index
+----------------------------------------------------------------
+=>History of Python
+=>Version of Python--MNC
+=>Downloading and Installing Python
+------------------------------------------------------------------------------------------------------------------------------------------------------------------
+							History of Python
+------------------------------------------------------------------------------------------------------------------------------------------------------------------
+=>The Python Programming Language Concevied (Fondation Stone laid Down) in the Year 1980.
+=>The Python Programming Language Implemented(Bring into Action) in the Year 1989.
+=>The Python Programming Language Officially Released in the Year 1991 Feb 20.
+=>The Python Programming Language Developed by GUIDO VAN ROSSUM (Father OR Author PYTHON ).
+=>The Python Programming Language Developed at CWI (Centrum Wiskunde Informatica) Institute in Nether Lands.
+=>The Python Programming Language Maintained and Managed by a Non-Commercial Organization called Python 
+    Software Foundation(PSF).
+=>The Official Web Site of Python Software Foundation(PSF) is www.python.org
+------------------------------------------------------------------------------------------------------------------------------------------------------------------
+							Version of Python--MNC
+------------------------------------------------------------------------------------------------------------------------------------------------------------------
+=>In Python Programming, we have 3 Types of Versions. They are
+
+		1. Python 1.x, Here 1 is Major Version and x Represents 0 1 2 3 4 5 6...etc called Monor Version(Outdated)
+		
+		2. Python 2.x  Here 2 is Major Version and x Represents 0 1 2 3 4 5 6 7  called Monor Version(Outdated)
+
+		3. Python 3.x (Current Version)
+				Here 3 is called Major Version and X represents 0 1 2 3  4 5 6 7 8-----Older Version
+														  9 10 11,12 -----Older Version, still Used in MNCs
+														  13-----------------Latest Version
+														  14----------Preview OR Future Version(2025-10-1)
+------------------------------------------------------------------------------------------------------------------------------------------------------------------
+							Downloading and Installing Python
+------------------------------------------------------------------------------------------------------------------------------------------------------------------
+=>Go to www.python.org
+=>Choose DownLoads and ensure that Downloading Process Completed
+=>Install by double clicking on Installed apps
+------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Python & Full Stack Python @ 4:00 PM IST by Mr K V Rao 
+Day-1 https://youtu.be/GdgsUJV8dWo
+Day-2 https://youtu.be/GAlCh5-NJFw
+Day-3 https://youtu.be/SaEIOlnR0f8
+Day-4 https://youtu.be/SrDUR3Gd354

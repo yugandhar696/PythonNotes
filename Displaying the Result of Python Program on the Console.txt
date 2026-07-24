@@ -1,0 +1,146 @@
+			=============================================================
+				Displaying the Result of Python Program on the Console
+			=============================================================
+=>To Display the Result of Python Program on the Console, we use a pre-Defined Function called print().
+=>print() is Pre-Defined Function, which is used for Displaying the Result of Python Program on the Console.
+=>We can print() in 7 Ways.
+----------------------------------------------------------------------------------------------------------------------------------------------------------
+Syntax-1.  print(Value)
+			OR
+		print(Val1,Val2,....,Val-n)
+----------------------------------------------------------------------------------------------------------------------------------------------------------
+=>This Syntax is used for Displaying the Value(s) on the Console.
+------------------
+Examples
+------------------
+>>> a=10
+>>> print(a)---------------------10
+>>> a=10
+>>> b=20
+>>> c=a+b
+>>> print(a,b,c)----------------10 20 30
+----------------------------------------------------------------------------------------------------------------------------------------------------------
+Syntax-2.  print(Msg)
+			OR
+		print(Msg1,Msg2,.....,Msg-n)
+			OR
+		print(Msg1+Msg2+.....+Msg-n)
+----------------------------------------------------------------------------------------------------------------------------------------------------------
+=>Here Msg1,Msg2,......,Msg-n Reprsents Str Type
+=>This Syntax is used for Displaying the Message(s) on the Console.
+--------------------------------
+Examples
+--------------------------------
+>>> print("Hello Python World")---------------Hello Python World
+>>> print("Hello","Python","World")---------Hello Python World
+>>> print("Hello"+"Python"+"World")-------HelloPythonWorld
+>>> print("Hello"+" "+"Python"+" "+"World")----Hello Python World
+>>> print("Python3.13")---------------------------------Python3.13
+>>> print("Python"+3.13)-------------------------------TypeError: can only concatenate str (not "float") to str
+>>> print("Python"+str(3.13))-------------------------Python3.13
+----------------------------------------------------------------------------------------------------------------------------------------------------------
+Syntax-3: print("Message Cum Value")
+				OR
+		print("Value cum Message")
+----------------------------------------------------------------------------------------------------------------------------------------------------------
+=>This Syntax is used for Displaying the Message Cum Value  on the Console.
+-----------------------
+Examples
+-----------------------
+>>> a=10
+>>> b=20
+>>> c=a+b
+>>> print("Sum=",c)---------------Sum= 30
+>>> print("Sum="+str(c))---------Sum=30
+>>> print(c,"is the sum")----------30 is the sum
+>>> print(str(c)+" is the sum")--30 is the sum
+--------------------------
+>>> a=10
+>>> b=20
+>>> c=a+b
+>>> print("Sum of",a,"and",b,"=",c)-----------Sum of 10 and 20 = 30
+>>> print("Sum of "+str(a)+" and "+str(b)+"="+str(c))----Sum of 10 and 20=30
+>>> print("sum(",a,",",b,")=",c)----------------------------------sum( 10 , 20 )= 30
+>>> print("sum("+str(a)+","+str(b)+")="+str(c))------------sum(10,20)=30
+----------------------------------------------------------------------------------------------------------------------------------------------------------
+Syntax-4: print(Message Cum Value with format())
+				OR
+		print(Value Cum Message with format())
+----------------------------------------------------------------------------------------------------------------------------------------------------------
+=>This Syntax displays Message Cum Value with format()
+=>Here the format() is used for Providing the Value(s) for Curly Brace(s) Respectively.
+-----------------------------------
+Examples
+-----------------------------------
+>>> a=10
+>>> print("Val of a={}".format(a))----------------Val of a=10
+>>> a=10
+>>> b=20
+>>> c=a+b
+>>> print("Sum={}".format(c))--------------------Sum=30
+>>> print("Sum of {} and {}={}".format(a,b,c))-------Sum of 10 and 20=30
+>>> print("sum({},{})={}".format(a,b,c))---------------sum(10,20)=30
+>>> print("{}+{}={}".format(a,b,c))--------------------10+20=30
+----------------------------------------------------------------------------------------------------------------------------------------------------------
+Syntax-5: print(f"{var1},{var2}....{var-n}")
+----------------------------------------------------------------------------------------------------------------------------------------------------------
+=>This Syntax displays Message Cum Value with letter 'f'.
+=>Here the letter 'f' is used for Providing the Value(s) for Curly Brace(s) with Variables Respectively.
+-------------------------------
+Examples
+-------------------------------
+>>> a=10
+>>> print(f"Val of a={a}")------------------Val of a=10
+>>> print(f"{a} is the val of a")----------10 is the val of a
+>>> a=10
+>>> b=20
+>>> c=a+b
+>>> print(f"sum of {a} and {b}={c}")--------sum of 10 and 20=30
+>>> print(f"sum({a},{b})={c}")----------------sum(10,20)=30
+----------------------------------------------------------------------------------------------------------------------------------------------------------
+Syntax6: print(Message Cum Value with format Specifier)
+				OR
+		print(Value Cum Message with format Specifier)
+----------------------------------------------------------------------------------------------------------------------------------------------------------
+=>=>This Syntax displays Message Cum Value with format specifiers
+---------------------------
+Examples
+---------------------------
+=>Here format Specifier Represents the following
+		i. %d Represents Integer Data
+		ii. %f Represents float Data
+		iii. %s Represents str Data.
+=>If Any value does not contains any format Specifier then we Must Convert that Value into str type and Use %s.
+--------------------------------
+Examples
+--------------------------------
+>>>a=10
+>>> print("Val of a=%d" %a)--------------Val of a=10
+>>> b=12.34
+>>> print("Val of b=%f" %b)--------------Val of b=12.340000
+>>> print("Val of b=%0.2f" %b)----------Val of b=12.34
+>>> print("Val of b=%0.8f" %b)----------Val of b=12.34000000
+>>> print("Val of a=%f" %a)--------------Val of a=10.000000
+>>> print("Val of a=%0.3f" %a)-----------Val of a=10.000
+>>> a=10
+>>> b=20
+>>> c=a+b
+>>> print("Sum of %d and %d=%0.2f" %(a,b,c))---------Sum of 10 and 20=30.00
+>>> sno=10
+>>> name="RS"
+>>> marks=23.45
+>>> print("My Number is %d and Name is %s and Marks is %0.2f" %(sno,name,marks))
+				My Number is 10 and Name is RS and Marks is 23.45
+>>> print("My Number is %d and Name is '%s' and Marks is %0.2f" %(sno,name,marks))
+				My Number is 10 and Name is 'RS' and Marks is 23.45
+----------------------------------------------------------------------------------------------------------------------------------------------------------
+Syntax-7:  print(Value,end="  ")
+----------------------------------------------------------------------------------------------------------------------------------------------------------
+=>This Syntax displays the values in same Line (Horizontally).
+---------------
+Examples
+-----------------
+r=range(10,21,2)
+for val in r:
+    print(val,end="  ")   #  10  12  14  16  18  20 
+----------------------------------------------------------------------------------------------------------------------------------------------------------

@@ -1,0 +1,27 @@
+				======================================================
+						Operators and Expressions in Python
+				======================================================
+=>An Operator is a Symbol which is used to Perform an Operation on the Data OR Values OR Objects
+=>If Two or More Values Connected with an Operator then It is Called Expression OR An Expression is a Collection of 
+    Operands OR Objects Connected with an Operator.
+=>In Python Programming, we have 7 Types of Operartors. They are
+
+				1. Arithmetic Operators
+				2. Assignment Operator
+				3. Relational Operators (Comparision Operators)
+				4. Logical Operators (Comparision Operators)
+				5. Bitwise Operators--Most Imp
+				6. Membership Operators
+					   i) in  Operator
+					   ii) not in Operator
+				7. Identity Operators
+					i) is Operator
+					ii) is not Operator
+--------------------------------------------------------------------------------------------------------------------------------------------------
+NOTE1: Python Programming Does not Support Unary Operator Like Pre and Post Increment and Decrement Operators 
+             (++ , --)
+NOTE2: Python Programming Does not Support Ternary Operator of C,C++ and Java ( varname=Expr1?Expr2:Expr3)
+-------------------------------
+NOTE3: Python Programming  Having Its Own Ternary Operator----- if..else operator
+NOTE4: Python Programming Supports Short Hand Operators Like += , -= , *= ,  /= , ...........etc
+===============================================x===========================================

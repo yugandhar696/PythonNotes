@@ -1,0 +1,20 @@
+
+
+My Task: I want to Generate Calendar of a Month  Date and Time
+
+		C/C++ Lang------------------> Code for above Task------>450 Lines of Code
+
+		Java Prog lang-------------->Code for above Task-------->25 Lines
+		C#.net Prog lang-------------->Code for above Task-------->25 Lines
+
+		PYTHOn Lang------------------>Code for above Task-------->2 Lines
+
+						"Less Lines of Code and Gives More Meaning"
+
+Libraries------->Place where It comes along lang with Full of Pre-Defined Code
+			To become Expert in Coding--Learning Must learn LIBRARIES--so that
+			Programmer can RE-USE the Pre-Defined Code
+
+C lang--Libraries ----Header files
+Java Lang--Libraries ---Packages
+Python Lang---Libraries----MODULES---->PACKAGES

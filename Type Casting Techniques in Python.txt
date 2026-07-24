@@ -1,0 +1,12 @@
+				======================================================
+						Type Casting Techniques in Python
+				======================================================
+=>The Purpose of Type Casting Techniques is that "To Convert One Possible Type of Value into Another Type Value".
+=>In Python Programming,Fundamentally, we have 5 Type Casting Techniques. They are
+
+					1. int()
+					2. float()
+					3. bool()
+					4. complex()
+					5. str()
+-------------------------------------------------------------------------------------------------------------------------------------------------------------

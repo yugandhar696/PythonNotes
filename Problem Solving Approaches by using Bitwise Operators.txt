@@ -1,0 +1,62 @@
+			=============================================================
+					Problem Solving Approaches by using Bitwise Operators
+							(Don't Use Set Functions)
+			=============================================================
+Consider the following Problem Statement
+
+			Set of Cricket Players={"Rohit","Kohli","Rossum"}
+			Set of Tennis Players={"Rossum","Travis","Hunter"}
+
+Answer the following Questions by writing Python Code
+
+		Q1. Find the Player names who are playing all the Games.
+		Q2. Find the Player names who are playing Both Crricket and Tennis.
+		Q3. Find the Player names who are playing Only Cricket But not Tennis.
+		Q4. Find the Player names who are playing  Only Tennis But not Cricket.
+		Q5. Find the Player names who are Exclusively playing Cricket and Tennis
+------------------------------------------------------------------------------------------------------------------------------------------------------------
+Q1. Find the Player names who are playing all the Games------Bitwise OR Operator ( | )
+------------------------------------------------------------------------------------------------------------------------------------------------------------
+>>> cp={"Rohit","Kohli","Rossum"}
+>>> tp={"Rossum","Travis","Hunter"}
+>>> print(cp,type(cp))-------------------------{'Kohli', 'Rossum', 'Rohit'} <class 'set'>
+>>> print(tp,type(tp))--------------------------{'Travis', 'Rossum', 'Hunter'} <class 'set'>
+>>> allcptp=cp|tp  # Bitwise OR Operator ( | )
+>>> print(allcptp,type(allcptp))------------{'Kohli', 'Rossum', 'Rohit', 'Hunter', 'Travis'} <class 'set'>
+------------------------------------------------------------------------------------------------------------------------------------------------------------
+Q2. Find the Player names who are playing Both Cricket and Tennis.---Bitwise AND Operator ( & )
+------------------------------------------------------------------------------------------------------------------------------------------------------------
+>>> cp={"Rohit","Kohli","Rossum"}
+>>> tp={"Rossum","Travis","Hunter"}
+>>> print(cp,type(cp))-------------------------{'Kohli', 'Rossum', 'Rohit'} <class 'set'>
+>>> print(tp,type(tp))--------------------------{'Travis', 'Rossum', 'Hunter'} <class 'set'>
+>>> bothcptp=cp&tp # Bitwise AND Operator ( & )
+>>> print(bothcptp,type(bothcptp))---------{'Rossum'} <class 'set'>
+------------------------------------------------------------------------------------------------------------------------------------------------------------
+Q3. Find the Player names who are playing Only Cricket But not Tennis.------Arithmetci MINUS Operator (-)
+------------------------------------------------------------------------------------------------------------------------------------------------------------
+>>> cp={"Rohit","Kohli","Rossum"}
+>>> tp={"Rossum","Travis","Hunter"}
+>>> print(cp,type(cp))-------------------------{'Kohli', 'Rossum', 'Rohit'} <class 'set'>
+>>> print(tp,type(tp))--------------------------{'Travis', 'Rossum', 'Hunter'} <class 'set'>
+>>> onlycp=cp-tp  #  Arithmetci MINUS Operator (-)
+>>> print(onlycp,type(onlycp))-------------{'Kohli', 'Rohit'} <class 'set'>
+------------------------------------------------------------------------------------------------------------------------------------------------------------
+Q4. Find the Player names who are playing  Only Tennis But not Cricket.---Arithmetci MINUS Operator (-)
+------------------------------------------------------------------------------------------------------------------------------------------------------------
+>>> cp={"Rohit","Kohli","Rossum"}
+>>> tp={"Rossum","Travis","Hunter"}
+>>> print(cp,type(cp))-------------------------{'Kohli', 'Rossum', 'Rohit'} <class 'set'>
+>>> print(tp,type(tp))--------------------------{'Travis', 'Rossum', 'Hunter'} <class 'set'>
+>>> onlytp=tp-cp  #Arithmetci MINUS Operator (-)
+>>> print(onlytp,type(onlytp))--------------{'Travis', 'Hunter'} <class 'set'>
+------------------------------------------------------------------------------------------------------------------------------------------------------------
+Q5. Find the Player names who are Exclusively playing Cricket and Tennis----Bitwise XOR Operator (^)
+------------------------------------------------------------------------------------------------------------------------------------------------------------
+>>> cp={"Rohit","Kohli","Rossum"}
+>>> tp={"Rossum","Travis","Hunter"}
+>>> print(cp,type(cp))-------------------------{'Kohli', 'Rossum', 'Rohit'} <class 'set'>
+>>> print(tp,type(tp))--------------------------{'Travis', 'Rossum', 'Hunter'} <class 'set'>
+>>> exclcptp=cp^tp # Bitwise XOR Operator (^)
+>>> print(exclcptp,type(exclcptp))---------------------{'Travis', 'Rohit', 'Kohli', 'Hunter'} <class 'set'>
+==============================================================================================

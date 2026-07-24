@@ -1,0 +1,66 @@
+				========================================================
+									2. bytes
+				========================================================
+=>Here 'bytes' is one of the Pre-Defined Class and Treated as Sequence Data Type.
+=>The Purpose of  'bytes' is that "To Implement End-to-Encryption"
+=>Programtically, To Implement End-to-End Encryption, bytes data type uses  (0,256). It stores 0 to 255 Values.
+=>Programtically, we don't have any symbolic notation to store bytes Data. But Convert any Type Data into bytes type 
+     by using bytes().
+=>An Object of bytes maintains Insertion Order (Nothing But whatever the Order we Organize, In the same Order the Data will be displyed)
+=>On the Object of bytes , we can perform Both Indexing and Slicing Operations
+=>An Object of bytes  belongs to IMMUTABLE bcoz  'bytes' object does not support item assignment
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+Examples
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+>>> lst=[145,198,156,0,113,188,145,256]
+>>> print(lst,type(lst))-------------------[145, 198, 156, 0, 113, 188, 145, 256] <class 'list'>
+>>> b=bytes(lst)----------------------------ValueError: bytes must be in range(0, 256)
+>>> lst=[145,198,156,-10,113,188,145,255]
+>>> print(lst,type(lst))---------------------[145, 198, 156, -10, 113, 188, 145, 255] <class 'list'>
+>>> b=bytes(lst)----------------------------ValueError: bytes must be in range(0, 256)
+---------------------------------------------------
+>>> lst=[145,198,156,0,145,255]
+>>> print(lst,type(lst))--------------------[145, 198, 156, 0, 145, 255] <class 'list'>
+>>> print(b,type(b))-------------------------b'\x91\xc6\x9c\x00\x91\xff' <class 'bytes'>
+>>> for kvr in b:
+...		print(kvr)
+...
+			145
+			198
+			156
+			0
+			145
+			255
+-----------------------------------------
+>>> lst=[145,198,156,0,145,255]
+>>> print(lst,type(lst))
+[145, 198, 156, 0, 145, 255] <class 'list'>
+>>> b=bytes(lst)
+>>> print(b,type(b))
+b'\x91\xc6\x9c\x00\x91\xff' <class 'bytes'>
+>>> for v in b:
+...		print(v)
+...
+			145
+			198
+			156
+			0
+			145
+			255
+>>> b[0]------------------------145
+>>> b[-1]-----------------------255
+>>> b[1]------------------------198
+>>> b[0:3]-----------------------b'\x91\xc6\x9c'
+>>> for v in b[0:3]:
+	    print(v)
+			145
+			198
+			156
+-----------------------------------------------------
+>>> lst=[145,198,156,0,145,255]
+>>> print(lst)------------------------------[145, 198, 156, 0, 145, 255]
+>>> b=bytes(lst)
+>>> print(b,type(b))--------------------b'\x91\xc6\x9c\x00\x91\xff' <class 'bytes'>
+>>> b[0]---------------------------------145
+>>> b[0]=234------------------------------TypeError: 'bytes' object does not support item assignment
+=======================================x=======================================================

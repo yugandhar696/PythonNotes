@@ -1,0 +1,25 @@
+				===============================================
+						5. Freeware and Open Source 
+				===============================================
+-------------------
+Freeware
+-------------------
+=>If any Software DownLoaded Freely From Official Source then It is called Freeware
+
+Examples:  PYTHON , JAVA
+---------------------
+Open Source
+---------------------
+=>If any Software able to Customize by third Party Vendors then It is Called Open Source.
+=>The Standard Name of Python Software is "CPYTHON".
+=>Some of the Company Vendors came forward and Customized 'CPYTHON' and Used as In-House Tools for the purpose of Performance Evaluation, Project sheduling, Releasing Dates..etc and the Customized Versions of CPYTHON are called Python Distributions.
+
+=> Some of the Python Distributions are
+			
+			1. Jpython OR Jython-------------->Used for Running Java Based Applications
+			2. IronPython OR IPython-------->Used for Running C#.net Based Applications
+			3. Ruby Python---------------------->Used for Running Ruby Based  Applications
+			4. Micro python----------------------->Used for Developing and Running Micro Controller Applications
+			5. Anaconda Python----------------->Used for Running Hadoop OR Big Data Applications
+			6. StackLess python----------------->To Develop Concurrency Based Applications.
+			.....................................etc
