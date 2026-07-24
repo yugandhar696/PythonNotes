@@ -1,0 +1,13 @@
+				=============================================================
+						2. Looping OR Iterating OR Repetative Statements
+				=============================================================
+=>The Purpose of  Looping OR Iterating OR Repetative Statements is that "To Perform Certain Operation Repeatedly for Finite Number of until Test Condtion becomes False."
+=>In Python Programming, we have 2 Types of Looping Statements. They are
+							1. while loop OR while..else loop
+							2. for loop  OR for..else loop
+=>When we are dealing with Looping Statements, we must Remember the following Points.
+
+				i. Initlization Part ( Where to Start)
+				ii. Conditional Part ( How long to Continue and where to stop)
+				iii. Updation Part ( Incrementation and Decrementation)
+==========================================x=================================================
